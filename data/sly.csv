@@ -1,0 +1,1094 @@
+Interaction_name,Signal,Ligand,Receptor,Complex1,Complex2,Agonist,Antagonist,CoAreceptor,CoIreceptor,Evidence,Interaction_type
+ABA_Solyc01g095700.3,ABA,ABA,Solyc01g095700.3,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc10g076410.1,ABA,ABA,Solyc10g076410.1,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc12g055990.2,ABA,ABA,Solyc12g055990.2,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc12g095970.2,ABA,ABA,Solyc12g095970.2,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc10g085310.1,ABA,ABA,Solyc10g085310.1,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc03g095780.2,ABA,ABA,Solyc03g095780.2,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc08g082180.3,ABA,ABA,Solyc08g082180.3,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc06g050500.2,ABA,ABA,Solyc06g050500.2,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc05g052420.2,ABA,ABA,Solyc05g052420.2,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc09g015380.1,ABA,ABA,Solyc09g015380.1,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc06g061180.1,ABA,ABA,Solyc06g061180.1,,,,,,,KEGG:sly04075,Signaling molecule
+ABA_Solyc08g076960.1,ABA,ABA,Solyc08g076960.1,,,,,,,KEGG:sly04075,Signaling molecule
+BR_Solyc04g051510.1,BR,BR,Solyc04g051510.1,,,,,,,KEGG:sly04075,Signaling molecule
+BR_Solyc04g051510.1_Solyc10g047140.2,BR,BR,Solyc04g051510.1,Solyc10g047140.2,,,,,,KEGG:sly04075,Signaling molecule
+BR_Solyc04g051510.1_Solyc01g104970.3,BR,BR,Solyc04g051510.1,Solyc01g104970.3,,,,,,KEGG:sly04075,Signaling molecule
+Ca2+_Solyc09g007840.3,Ca2+,Ca2+,Solyc09g007840.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc05g050350.2,Ca2+,Ca2+,Solyc05g050350.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g116850.3,Ca2+,Ca2+,Solyc03g116850.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g086990.3,Ca2+,Ca2+,Solyc02g086990.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g069580.2,Ca2+,Ca2+,Solyc11g069580.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc08g069140.3,Ca2+,Ca2+,Solyc08g069140.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g007260.3,Ca2+,Ca2+,Solyc03g007260.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc05g050380.3,Ca2+,Ca2+,Solyc05g050380.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc05g050360.3,Ca2+,Ca2+,Solyc05g050360.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g114110.3,Ca2+,Ca2+,Solyc03g114110.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g098210.3,Ca2+,Ca2+,Solyc03g098210.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc06g051920.3,Ca2+,Ca2+,Solyc06g051920.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc07g006510.3,Ca2+,Ca2+,Solyc07g006510.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc12g005400.2,Ca2+,Ca2+,Solyc12g005400.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g088560.3,Ca2+,Ca2+,Solyc02g088560.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc12g010010.2,Ca2+,Ca2+,Solyc12g010010.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g018110.1,Ca2+,Ca2+,Solyc04g018110.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g097100.1,Ca2+,Ca2+,Solyc03g097100.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc05g050750.1,Ca2+,Ca2+,Solyc05g050750.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g072270.2,Ca2+,Ca2+,Solyc11g072270.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc08g076493.1,Ca2+,Ca2+,Solyc08g076493.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g005750.3,Ca2+,Ca2+,Solyc10g005750.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g058170.1,Ca2+,Ca2+,Solyc04g058170.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g058160.2,Ca2+,Ca2+,Solyc04g058160.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g094000.1,Ca2+,Ca2+,Solyc02g094000.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g005370.3,Ca2+,Ca2+,Solyc01g005370.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc12g099990.2,Ca2+,Ca2+,Solyc12g099990.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g079755.1,Ca2+,Ca2+,Solyc10g079755.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g079420.1,Ca2+,Ca2+,Solyc10g079420.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g088090.1,Ca2+,Ca2+,Solyc02g088090.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g063350.1,Ca2+,Ca2+,Solyc02g063350.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g063340.1,Ca2+,Ca2+,Solyc02g063340.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g044900.3,Ca2+,Ca2+,Solyc03g044900.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc09g055880.1,Ca2+,Ca2+,Solyc09g055880.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g005240.2,Ca2+,Ca2+,Solyc03g005240.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g091500.1,Ca2+,Ca2+,Solyc02g091500.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g008950.3,Ca2+,Ca2+,Solyc01g008950.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g091480.1,Ca2+,Ca2+,Solyc02g091480.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g074740.1,Ca2+,Ca2+,Solyc10g074740.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc06g053930.3,Ca2+,Ca2+,Solyc06g053930.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc06g069740.1,Ca2+,Ca2+,Solyc06g069740.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g118810.1,Ca2+,Ca2+,Solyc03g118810.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g016400.3,Ca2+,Ca2+,Solyc04g016400.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g068460.2,Ca2+,Ca2+,Solyc11g068460.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g010020.3,Ca2+,Ca2+,Solyc01g010020.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g058720.3,Ca2+,Ca2+,Solyc01g058720.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g026350.3,Ca2+,Ca2+,Solyc04g026350.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g065000.1,Ca2+,Ca2+,Solyc02g065000.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc09g092020.3,Ca2+,Ca2+,Solyc09g092020.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g079890.2,Ca2+,Ca2+,Solyc10g079890.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g005040.1,Ca2+,Ca2+,Solyc03g005040.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc00g120930.2,Ca2+,Ca2+,Solyc00g120930.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g114420.1,Ca2+,Ca2+,Solyc03g114420.1,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g108190.3,Ca2+,Ca2+,Solyc01g108190.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g071760.2,Ca2+,Ca2+,Solyc11g071760.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g098050.3,Ca2+,Ca2+,Solyc03g098050.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g081170.2,Ca2+,Ca2+,Solyc10g081170.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g033540.3,Ca2+,Ca2+,Solyc03g033540.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g009800.3,Ca2+,Ca2+,Solyc04g009800.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g113390.3,Ca2+,Ca2+,Solyc03g113390.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g081740.2,Ca2+,Ca2+,Solyc10g081740.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g018610.2,Ca2+,Ca2+,Solyc11g018610.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g108400.3,Ca2+,Ca2+,Solyc01g108400.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g065660.2,Ca2+,Ca2+,Solyc11g065660.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g090510.3,Ca2+,Ca2+,Solyc02g090510.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g096820.3,Ca2+,Ca2+,Solyc01g096820.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc09g005550.3,Ca2+,Ca2+,Solyc09g005550.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc06g073350.3,Ca2+,Ca2+,Solyc06g073350.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g006730.3,Ca2+,Ca2+,Solyc01g006730.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc06g065380.3,Ca2+,Ca2+,Solyc06g065380.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g074570.2,Ca2+,Ca2+,Solyc10g074570.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g076900.2,Ca2+,Ca2+,Solyc10g076900.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g008740.2,Ca2+,Ca2+,Solyc01g008740.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc12g099790.2,Ca2+,Ca2+,Solyc12g099790.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc08g008170.3,Ca2+,Ca2+,Solyc08g008170.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g032820.3,Ca2+,Ca2+,Solyc02g032820.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g006370.2,Ca2+,Ca2+,Solyc11g006370.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g112250.3,Ca2+,Ca2+,Solyc01g112250.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g079130.2,Ca2+,Ca2+,Solyc10g079130.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc04g049160.3,Ca2+,Ca2+,Solyc04g049160.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc02g083850.3,Ca2+,Ca2+,Solyc02g083850.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc11g064900.2,Ca2+,Ca2+,Solyc11g064900.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g096350.3,Ca2+,Ca2+,Solyc01g096350.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g006840.3,Ca2+,Ca2+,Solyc01g006840.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g081640.2,Ca2+,Ca2+,Solyc10g081640.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc05g056570.3,Ca2+,Ca2+,Solyc05g056570.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc01g008440.3,Ca2+,Ca2+,Solyc01g008440.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc10g078390.2,Ca2+,Ca2+,Solyc10g078390.2,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc07g064610.3,Ca2+,Ca2+,Solyc07g064610.3,,,,,,,KEGG:sly04626,Signaling molecule
+Ca2+_Solyc03g031670.3,Ca2+,Ca2+,Solyc03g031670.3,,,,,,,KEGG:sly04626,Signaling molecule
+chitin_Solyc02g081050.3,chitin,chitin,Solyc02g081050.3,,,,,,,KEGG:sly04626,Signaling molecule
+chitin_Solyc07g049180.3,chitin,chitin,Solyc07g049180.3,,,,,,,KEGG:sly04626,Signaling molecule
+CTK_Solyc05g015610.3,CTK,CTK,Solyc05g015610.3,,,,,,,KEGG:sly04075,Signaling molecule
+CTK_Solyc07g047770.3,CTK,CTK,Solyc07g047770.3,,,,,,,KEGG:sly04075,Signaling molecule
+CTK_Solyc04g008110.3,CTK,CTK,Solyc04g008110.3,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc05g055070.3,ET,ET,Solyc05g055070.3,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc06g053710.3,ET,ET,Solyc06g053710.3,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc11g006180.2,ET,ET,Solyc11g006180.2,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc09g089610.3,ET,ET,Solyc09g089610.3,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc09g075440.3,ET,ET,Solyc09g075440.3,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc12g011330.3,ET,ET,Solyc12g011330.3,,,,,,,KEGG:sly04075,Signaling molecule
+ET_Solyc07g056580.3,ET,ET,Solyc07g056580.3,,,,,,,KEGG:sly04075,Signaling molecule
+flg22_Solyc02g068820.2,flg22,flg22,Solyc02g068820.2,,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc03g006030.3,flg22,flg22,Solyc03g006030.3,,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc03g006080.3,flg22,flg22,Solyc03g006080.3,,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc12g008400.2,flg22,flg22,Solyc12g008400.2,,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc04g015980.3,flg22,flg22,Solyc04g015980.3,,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc02g072393.1,flg22,flg22,Solyc02g072393.1,,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc02g068820.2_Solyc10g047140.2,flg22,flg22,Solyc02g068820.2,Solyc10g047140.2,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc03g006030.3_Solyc10g047140.2,flg22,flg22,Solyc03g006030.3,Solyc10g047140.2,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc03g006080.3_Solyc10g047140.2,flg22,flg22,Solyc03g006080.3,Solyc10g047140.2,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc12g008400.2_Solyc10g047140.2,flg22,flg22,Solyc12g008400.2,Solyc10g047140.2,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc04g015980.3_Solyc10g047140.2,flg22,flg22,Solyc04g015980.3,Solyc10g047140.2,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc02g072393.1_Solyc10g047140.2,flg22,flg22,Solyc02g072393.1,Solyc10g047140.2,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc02g068820.2_Solyc01g104970.3,flg22,flg22,Solyc02g068820.2,Solyc01g104970.3,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc03g006030.3_Solyc01g104970.3,flg22,flg22,Solyc03g006030.3,Solyc01g104970.3,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc03g006080.3_Solyc01g104970.3,flg22,flg22,Solyc03g006080.3,Solyc01g104970.3,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc12g008400.2_Solyc01g104970.3,flg22,flg22,Solyc12g008400.2,Solyc01g104970.3,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc04g015980.3_Solyc01g104970.3,flg22,flg22,Solyc04g015980.3,Solyc01g104970.3,,,,,,KEGG:sly04626,Signaling molecule
+flg22_Solyc02g072393.1_Solyc01g104970.3,flg22,flg22,Solyc02g072393.1,Solyc01g104970.3,,,,,,KEGG:sly04626,Signaling molecule
+GA_Solyc09g074270.3,GA,GA,Solyc09g074270.3,,,,,,,KEGG:sly04075,Signaling molecule
+GA_Solyc01g098390.3,GA,GA,Solyc01g098390.3,,,,,,,KEGG:sly04075,Signaling molecule
+IAA_Solyc01g111310.3,IAA,IAA,Solyc01g111310.3,,,,,,,KEGG:sly04075,Signaling molecule
+IAA_Solyc11g013310.2,IAA,IAA,Solyc11g013310.2,,,,,,,KEGG:sly04075,Signaling molecule
+IAA_Solyc10g076790.2,IAA,IAA,Solyc10g076790.2,,,,,,,KEGG:sly04075,Signaling molecule
+IAA_Solyc09g014380.3,IAA,IAA,Solyc09g014380.3,,,,,,,KEGG:sly04075,Signaling molecule
+IAA_Solyc10g055260.2,IAA,IAA,Solyc10g055260.2,,,,,,,KEGG:sly04075,Signaling molecule
+JA_Solyc05g052620.3,JA,JA,Solyc05g052620.3,,,,,,,KEGG:sly04075,Signaling molecule
+SA_Solyc10g079750.2,SA,SA,Solyc10g079750.2,,,,,,,KEGG:sly04075,Signaling molecule
+SA_Solyc10g079460.1,SA,SA,Solyc10g079460.1,,,,,,,KEGG:sly04075,Signaling molecule
+SA_Solyc04g040220.3,SA,SA,Solyc04g040220.3,,,,,,,KEGG:sly04075,Signaling molecule
+SA_Solyc07g040690.3,SA,SA,Solyc07g040690.3,,,,,,,KEGG:sly04075,Signaling molecule
+SA_Solyc02g069310.3,SA,SA,Solyc02g069310.3,,,,,,,KEGG:sly04075,Signaling molecule
+SA_Solyc07g044980.3,SA,SA,Solyc07g044980.3,,,,,,,KEGG:sly04075,Signaling molecule
+Solyc03g007230.3_Solyc01g095700.3,ABA,Solyc03g007230.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc01g095700.3,ABA,Solyc05g052980.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc01g095700.3,ABA,Solyc08g062650.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc01g095700.3,ABA,Solyc07g040990.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc01g095700.3,ABA,Solyc03g121880.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc01g095700.3,ABA,Solyc06g076400.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc08g082260.2_Solyc01g095700.3,ABA,Solyc08g082260.2,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc01g095700.3,ABA,Solyc12g096020.2,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc01g095700.3,ABA,Solyc03g096670.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc03g006960.3_Solyc01g095700.3,ABA,Solyc03g006960.3,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc03g006940.2_Solyc01g095700.3,ABA,Solyc03g006940.2,Solyc01g095700.3,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc10g076410.1,ABA,Solyc05g052980.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc10g076410.1,ABA,Solyc07g040990.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc10g076410.1,ABA,Solyc08g062650.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc10g076410.1,ABA,Solyc03g121880.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc10g076410.1,ABA,Solyc06g076400.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc10g076410.1,ABA,Solyc03g096670.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc10g076410.1,ABA,Solyc12g096020.2,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc05g007830.3_Solyc10g076410.1,ABA,Solyc05g007830.3,Solyc10g076410.1,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc12g055990.2,ABA,Solyc08g062650.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc12g055990.2,ABA,Solyc12g096020.2,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc12g055990.2,ABA,Solyc03g096670.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc12g055990.2,ABA,Solyc07g040990.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc03g007230.3_Solyc12g055990.2,ABA,Solyc03g007230.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc12g055990.2,ABA,Solyc06g076400.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc08g082260.2_Solyc12g055990.2,ABA,Solyc08g082260.2,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc12g055990.2,ABA,Solyc05g052980.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc12g055990.2,ABA,Solyc03g121880.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc03g006960.3_Solyc12g055990.2,ABA,Solyc03g006960.3,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc03g006940.2_Solyc12g055990.2,ABA,Solyc03g006940.2,Solyc12g055990.2,,,,,,,STRING database,Interacting protein
+Solyc08g082260.2_Solyc12g095970.2,ABA,Solyc08g082260.2,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc12g095970.2,ABA,Solyc05g052980.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc03g007230.3_Solyc12g095970.2,ABA,Solyc03g007230.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc12g095970.2,ABA,Solyc06g076400.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc12g095970.2,ABA,Solyc07g040990.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc12g095970.2,ABA,Solyc12g096020.2,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc12g095970.2,ABA,Solyc03g096670.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc12g095970.2,ABA,Solyc08g062650.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc03g006940.2_Solyc12g095970.2,ABA,Solyc03g006940.2,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc03g006960.3_Solyc12g095970.2,ABA,Solyc03g006960.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc12g095970.2,ABA,Solyc03g121880.3,Solyc12g095970.2,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc10g085310.1,ABA,Solyc06g076400.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc04g076140.3_Solyc10g085310.1,ABA,Solyc04g076140.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc10g085310.1,ABA,Solyc12g096020.2,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc10g085310.1,ABA,Solyc03g096670.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc10g085310.1,ABA,Solyc05g052980.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc10g085310.1,ABA,Solyc08g062650.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc10g085310.1,ABA,Solyc07g040990.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc10g085310.1,ABA,Solyc03g121880.3,Solyc10g085310.1,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc03g095780.2,ABA,Solyc12g096020.2,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc03g095780.2,ABA,Solyc03g096670.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc04g076140.3_Solyc03g095780.2,ABA,Solyc04g076140.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc03g095780.2,ABA,Solyc06g076400.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc03g095780.2,ABA,Solyc07g040990.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc03g095780.2,ABA,Solyc08g062650.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc03g095780.2,ABA,Solyc05g052980.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc03g095780.2,ABA,Solyc03g121880.3,Solyc03g095780.2,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc08g082180.3,ABA,Solyc07g040990.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc08g082180.3,ABA,Solyc12g096020.2,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc08g082180.3,ABA,Solyc03g096670.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc08g082180.3,ABA,Solyc08g062650.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc08g082260.2_Solyc08g082180.3,ABA,Solyc08g082260.2,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc08g082180.3,ABA,Solyc05g052980.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc03g007230.3_Solyc08g082180.3,ABA,Solyc03g007230.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc08g082180.3,ABA,Solyc06g076400.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc03g006940.2_Solyc08g082180.3,ABA,Solyc03g006940.2,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc03g006960.3_Solyc08g082180.3,ABA,Solyc03g006960.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc08g082180.3,ABA,Solyc03g121880.3,Solyc08g082180.3,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc06g050500.2,ABA,Solyc05g052980.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc06g050500.2,ABA,Solyc08g062650.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc06g050500.2,ABA,Solyc07g040990.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc06g050500.2,ABA,Solyc03g121880.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc06g050500.2,ABA,Solyc06g076400.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc04g076140.3_Solyc06g050500.2,ABA,Solyc04g076140.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc06g050500.2,ABA,Solyc03g096670.3,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc06g050500.2,ABA,Solyc12g096020.2,Solyc06g050500.2,,,,,,,STRING database,Interacting protein
+Solyc05g007830.3_Solyc05g052420.2,ABA,Solyc05g007830.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc05g052420.2,ABA,Solyc03g096670.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc05g052420.2,ABA,Solyc12g096020.2,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc05g052420.2,ABA,Solyc06g076400.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc05g052420.2,ABA,Solyc03g121880.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc05g052420.2,ABA,Solyc07g040990.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc05g052420.2,ABA,Solyc08g062650.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc05g052420.2,ABA,Solyc05g052980.3,Solyc05g052420.2,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc09g015380.1,ABA,Solyc03g121880.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc09g015380.1,ABA,Solyc07g040990.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc09g015380.1,ABA,Solyc08g062650.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc09g015380.1,ABA,Solyc05g052980.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc05g007830.3_Solyc09g015380.1,ABA,Solyc05g007830.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc09g015380.1,ABA,Solyc03g096670.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc09g015380.1,ABA,Solyc12g096020.2,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc09g015380.1,ABA,Solyc06g076400.3,Solyc09g015380.1,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc06g061180.1,ABA,Solyc06g076400.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc06g061180.1,ABA,Solyc12g096020.2,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc06g061180.1,ABA,Solyc03g096670.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc03g006940.2_Solyc06g061180.1,ABA,Solyc03g006940.2,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc03g006960.3_Solyc06g061180.1,ABA,Solyc03g006960.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc06g061180.1,ABA,Solyc05g052980.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc03g005355.1_Solyc06g061180.1,ABA,Solyc03g005355.1,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc06g061180.1,ABA,Solyc07g040990.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc06g061180.1,ABA,Solyc08g062650.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc06g061180.1,ABA,Solyc03g121880.3,Solyc06g061180.1,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc08g076960.1,ABA,Solyc05g052980.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc03g005355.1_Solyc08g076960.1,ABA,Solyc03g005355.1,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc08g062650.3_Solyc08g076960.1,ABA,Solyc08g062650.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc07g040990.3_Solyc08g076960.1,ABA,Solyc07g040990.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc03g121880.3_Solyc08g076960.1,ABA,Solyc03g121880.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc06g076400.3_Solyc08g076960.1,ABA,Solyc06g076400.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc12g096020.2_Solyc08g076960.1,ABA,Solyc12g096020.2,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc03g096670.3_Solyc08g076960.1,ABA,Solyc03g096670.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc03g006960.3_Solyc08g076960.1,ABA,Solyc03g006960.3,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc03g006940.2_Solyc08g076960.1,ABA,Solyc03g006940.2,Solyc08g076960.1,,,,,,,STRING database,Interacting protein
+Solyc04g082260.3_Solyc04g051510.1,BR,Solyc04g082260.3,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc04g051510.1,BR,Solyc10g047140.2,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc12g099830.2_Solyc04g051510.1,BR,Solyc12g099830.2,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc04g079110.1_Solyc04g051510.1,BR,Solyc04g079110.1,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc04g051510.1,BR,Solyc01g104970.3,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc01g104920.3_Solyc04g051510.1,BR,Solyc01g104920.3,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc01g106770.3_Solyc04g051510.1,BR,Solyc01g106770.3,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc04g072570.3_Solyc04g051510.1,BR,Solyc04g072570.3,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc11g064890.2_Solyc04g051510.1,BR,Solyc11g064890.2,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc01g080880.3_Solyc04g051510.1,BR,Solyc01g080880.3,Solyc04g051510.1,,,,,,,STRING database,Interacting protein
+Solyc03g025350.3_Solyc11g069580.2,Ca2+,Solyc03g025350.3,Solyc11g069580.2,,,,,,,STRING database,Interacting protein
+Solyc09g072690.1_Solyc11g069580.2,Ca2+,Solyc09g072690.1,Solyc11g069580.2,,,,,,,STRING database,Interacting protein
+Solyc02g084800.3_Solyc03g007260.3,Ca2+,Solyc02g084800.3,Solyc03g007260.3,,,,,,,STRING database,Interacting protein
+Solyc04g015980.3_Solyc03g007260.3,Ca2+,Solyc04g015980.3,Solyc03g007260.3,,,,,,,STRING database,Interacting protein
+Solyc03g033710.3_Solyc03g007260.3,Ca2+,Solyc03g033710.3,Solyc03g007260.3,,,,,,,STRING database,Interacting protein
+Solyc02g091590.3_Solyc03g098210.3,Ca2+,Solyc02g091590.3,Solyc03g098210.3,,,,,,,STRING database,Interacting protein
+Solyc02g065520.1_Solyc03g098210.3,Ca2+,Solyc02g065520.1,Solyc03g098210.3,,,,,,,STRING database,Interacting protein
+Solyc03g096660.2_Solyc05g050750.1,Ca2+,Solyc03g096660.2,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc06g005720.3_Solyc05g050750.1,Ca2+,Solyc06g005720.3,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc03g096640.3_Solyc05g050750.1,Ca2+,Solyc03g096640.3,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc10g081560.2_Solyc05g050750.1,Ca2+,Solyc10g081560.2,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc06g083490.3_Solyc05g050750.1,Ca2+,Solyc06g083490.3,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc04g054950.3_Solyc05g050750.1,Ca2+,Solyc04g054950.3,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc09g011130.2_Solyc05g050750.1,Ca2+,Solyc09g011130.2,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc10g086620.2_Solyc05g050750.1,Ca2+,Solyc10g086620.2,Solyc05g050750.1,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc12g099990.2,Ca2+,Solyc12g015870.2,Solyc12g099990.2,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc12g099990.2,Ca2+,Solyc06g036290.3,Solyc12g099990.2,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc12g099990.2,Ca2+,Solyc04g081490.3,Solyc12g099990.2,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc12g099990.2,Ca2+,Solyc04g011500.3,Solyc12g099990.2,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc12g099990.2,Ca2+,Solyc01g104775.1,Solyc12g099990.2,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc02g088090.1,Ca2+,Solyc12g015870.2,Solyc02g088090.1,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc02g088090.1,Ca2+,Solyc06g036290.3,Solyc02g088090.1,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc02g088090.1,Ca2+,Solyc04g081490.3,Solyc02g088090.1,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc02g088090.1,Ca2+,Solyc04g011500.3,Solyc02g088090.1,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc02g088090.1,Ca2+,Solyc01g104775.1,Solyc02g088090.1,,,,,,,STRING database,Interacting protein
+Solyc09g011130.2_Solyc09g055880.1,Ca2+,Solyc09g011130.2,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc10g086620.2_Solyc09g055880.1,Ca2+,Solyc10g086620.2,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc04g054950.3_Solyc09g055880.1,Ca2+,Solyc04g054950.3,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc06g083490.3_Solyc09g055880.1,Ca2+,Solyc06g083490.3,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc10g081560.2_Solyc09g055880.1,Ca2+,Solyc10g081560.2,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc03g096640.3_Solyc09g055880.1,Ca2+,Solyc03g096640.3,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc06g005720.3_Solyc09g055880.1,Ca2+,Solyc06g005720.3,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc03g096660.2_Solyc09g055880.1,Ca2+,Solyc03g096660.2,Solyc09g055880.1,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc01g008950.3,Ca2+,Solyc12g015870.2,Solyc01g008950.3,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc01g008950.3,Ca2+,Solyc06g036290.3,Solyc01g008950.3,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc01g008950.3,Ca2+,Solyc04g081490.3,Solyc01g008950.3,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc01g008950.3,Ca2+,Solyc04g011500.3,Solyc01g008950.3,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc01g008950.3,Ca2+,Solyc01g104775.1,Solyc01g008950.3,,,,,,,STRING database,Interacting protein
+Solyc01g080680.3_Solyc06g053930.3,Ca2+,Solyc01g080680.3,Solyc06g053930.3,,,,,,,STRING database,Interacting protein
+Solyc07g018070.3_Solyc06g053930.3,Ca2+,Solyc07g018070.3,Solyc06g053930.3,,,,,,,STRING database,Interacting protein
+Solyc03g098050.3_Solyc06g069740.1,Ca2+,Solyc03g098050.3,Solyc06g069740.1,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc06g069740.1,Ca2+,Solyc01g104775.1,Solyc06g069740.1,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc06g069740.1,Ca2+,Solyc04g011500.3,Solyc06g069740.1,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc06g069740.1,Ca2+,Solyc04g081490.3,Solyc06g069740.1,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc06g069740.1,Ca2+,Solyc12g015870.2,Solyc06g069740.1,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc06g069740.1,Ca2+,Solyc06g036290.3,Solyc06g069740.1,,,,,,,STRING database,Interacting protein
+Solyc12g100353.1_Solyc04g016400.3,Ca2+,Solyc12g100353.1,Solyc04g016400.3,,,,,,,STRING database,Interacting protein
+Solyc12g100350.2_Solyc04g016400.3,Ca2+,Solyc12g100350.2,Solyc04g016400.3,,,,,,,STRING database,Interacting protein
+Solyc05g008090.3_Solyc04g016400.3,Ca2+,Solyc05g008090.3,Solyc04g016400.3,,,,,,,STRING database,Interacting protein
+Solyc01g088020.3_Solyc04g016400.3,Ca2+,Solyc01g088020.3,Solyc04g016400.3,,,,,,,STRING database,Interacting protein
+Solyc12g037990.1_Solyc04g016400.3,Ca2+,Solyc12g037990.1,Solyc04g016400.3,,,,,,,STRING database,Interacting protein
+Solyc12g100350.2_Solyc11g068460.2,Ca2+,Solyc12g100350.2,Solyc11g068460.2,,,,,,,STRING database,Interacting protein
+Solyc12g100353.1_Solyc11g068460.2,Ca2+,Solyc12g100353.1,Solyc11g068460.2,,,,,,,STRING database,Interacting protein
+Solyc05g008090.3_Solyc11g068460.2,Ca2+,Solyc05g008090.3,Solyc11g068460.2,,,,,,,STRING database,Interacting protein
+Solyc01g088020.3_Solyc11g068460.2,Ca2+,Solyc01g088020.3,Solyc11g068460.2,,,,,,,STRING database,Interacting protein
+Solyc12g037990.1_Solyc11g068460.2,Ca2+,Solyc12g037990.1,Solyc11g068460.2,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc01g058720.3,Ca2+,Solyc01g104775.1,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc02g079960.3_Solyc01g058720.3,Ca2+,Solyc02g079960.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc03g093240.3_Solyc01g058720.3,Ca2+,Solyc03g093240.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc03g095500.3_Solyc01g058720.3,Ca2+,Solyc03g095500.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc01g058720.3,Ca2+,Solyc04g011500.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc06g005170.3_Solyc01g058720.3,Ca2+,Solyc06g005170.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc02g084710.3_Solyc01g058720.3,Ca2+,Solyc02g084710.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc01g058720.3,Ca2+,Solyc04g081490.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc01g058720.3,Ca2+,Solyc12g015870.2,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc01g100380.3_Solyc01g058720.3,Ca2+,Solyc01g100380.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc07g053970.3_Solyc01g058720.3,Ca2+,Solyc07g053970.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc01g058720.3,Ca2+,Solyc06g036290.3,Solyc01g058720.3,,,,,,,STRING database,Interacting protein
+Solyc02g068110.3_Solyc04g026350.3,Ca2+,Solyc02g068110.3,Solyc04g026350.3,,,,,,,STRING database,Interacting protein
+Solyc11g011150.2_Solyc04g026350.3,Ca2+,Solyc11g011150.2,Solyc04g026350.3,,,,,,,STRING database,Interacting protein
+Solyc11g069590.2_Solyc02g065000.1,Ca2+,Solyc11g069590.2,Solyc02g065000.1,,,,,,,STRING database,Interacting protein
+Solyc07g052960.2_Solyc02g065000.1,Ca2+,Solyc07g052960.2,Solyc02g065000.1,,,,,,,STRING database,Interacting protein
+Solyc10g083550.1_Solyc02g065000.1,Ca2+,Solyc10g083550.1,Solyc02g065000.1,,,,,,,STRING database,Interacting protein
+Solyc08g082910.2_Solyc02g065000.1,Ca2+,Solyc08g082910.2,Solyc02g065000.1,,,,,,,STRING database,Interacting protein
+Solyc02g092570.1_Solyc02g065000.1,Ca2+,Solyc02g092570.1,Solyc02g065000.1,,,,,,,STRING database,Interacting protein
+Solyc12g014320.2_Solyc02g065000.1,Ca2+,Solyc12g014320.2,Solyc02g065000.1,,,,,,,STRING database,Interacting protein
+Solyc01g088020.3_Solyc10g079890.2,Ca2+,Solyc01g088020.3,Solyc10g079890.2,,,,,,,STRING database,Interacting protein
+Solyc12g037990.1_Solyc10g079890.2,Ca2+,Solyc12g037990.1,Solyc10g079890.2,,,,,,,STRING database,Interacting protein
+Solyc12g100353.1_Solyc10g079890.2,Ca2+,Solyc12g100353.1,Solyc10g079890.2,,,,,,,STRING database,Interacting protein
+Solyc12g100350.2_Solyc10g079890.2,Ca2+,Solyc12g100350.2,Solyc10g079890.2,,,,,,,STRING database,Interacting protein
+Solyc05g008090.3_Solyc10g079890.2,Ca2+,Solyc05g008090.3,Solyc10g079890.2,,,,,,,STRING database,Interacting protein
+Solyc02g092570.1_Solyc01g108190.3,Ca2+,Solyc02g092570.1,Solyc01g108190.3,,,,,,,STRING database,Interacting protein
+Solyc12g014320.2_Solyc01g108190.3,Ca2+,Solyc12g014320.2,Solyc01g108190.3,,,,,,,STRING database,Interacting protein
+Solyc08g082910.2_Solyc01g108190.3,Ca2+,Solyc08g082910.2,Solyc01g108190.3,,,,,,,STRING database,Interacting protein
+Solyc07g052960.2_Solyc01g108190.3,Ca2+,Solyc07g052960.2,Solyc01g108190.3,,,,,,,STRING database,Interacting protein
+Solyc10g083550.1_Solyc01g108190.3,Ca2+,Solyc10g083550.1,Solyc01g108190.3,,,,,,,STRING database,Interacting protein
+Solyc11g069590.2_Solyc01g108190.3,Ca2+,Solyc11g069590.2,Solyc01g108190.3,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc03g098050.3,Ca2+,Solyc04g011500.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc06g069740.1_Solyc03g098050.3,Ca2+,Solyc06g069740.1,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc05g052270.2_Solyc03g098050.3,Ca2+,Solyc05g052270.2,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc03g098050.3,Ca2+,Solyc01g104775.1,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc04g048900.3_Solyc03g098050.3,Ca2+,Solyc04g048900.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc03g098050.3,Ca2+,Solyc06g036290.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc01g100380.3_Solyc03g098050.3,Ca2+,Solyc01g100380.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc02g078260.3_Solyc03g098050.3,Ca2+,Solyc02g078260.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc03g098050.3,Ca2+,Solyc12g015870.2,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc03g098050.3,Ca2+,Solyc04g081490.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc06g005170.3_Solyc03g098050.3,Ca2+,Solyc06g005170.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc05g056230.3_Solyc03g098050.3,Ca2+,Solyc05g056230.3,Solyc03g098050.3,,,,,,,STRING database,Interacting protein
+Solyc04g011500.3_Solyc10g081170.2,Ca2+,Solyc04g011500.3,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc01g104775.1_Solyc10g081170.2,Ca2+,Solyc01g104775.1,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc12g015870.2_Solyc10g081170.2,Ca2+,Solyc12g015870.2,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc01g100380.3_Solyc10g081170.2,Ca2+,Solyc01g100380.3,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc06g036290.3_Solyc10g081170.2,Ca2+,Solyc06g036290.3,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc05g056230.3_Solyc10g081170.2,Ca2+,Solyc05g056230.3,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc04g081490.3_Solyc10g081170.2,Ca2+,Solyc04g081490.3,Solyc10g081170.2,,,,,,,STRING database,Interacting protein
+Solyc01g099620.3_Solyc03g033540.3,Ca2+,Solyc01g099620.3,Solyc03g033540.3,,,,,,,STRING database,Interacting protein
+Solyc03g117980.3_Solyc03g033540.3,Ca2+,Solyc03g117980.3,Solyc03g033540.3,,,,,,,STRING database,Interacting protein
+Solyc01g099620.3_Solyc03g113390.3,Ca2+,Solyc01g099620.3,Solyc03g113390.3,,,,,,,STRING database,Interacting protein
+Solyc08g081690.3_Solyc03g113390.3,Ca2+,Solyc08g081690.3,Solyc03g113390.3,,,,,,,STRING database,Interacting protein
+Solyc05g025683.1_Solyc03g113390.3,Ca2+,Solyc05g025683.1,Solyc03g113390.3,,,,,,,STRING database,Interacting protein
+Solyc03g117980.3_Solyc03g113390.3,Ca2+,Solyc03g117980.3,Solyc03g113390.3,,,,,,,STRING database,Interacting protein
+Solyc07g042460.2_Solyc03g113390.3,Ca2+,Solyc07g042460.2,Solyc03g113390.3,,,,,,,STRING database,Interacting protein
+Solyc09g005300.3_Solyc09g005550.3,Ca2+,Solyc09g005300.3,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc04g054517.1_Solyc09g005550.3,Ca2+,Solyc04g054517.1,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc07g041640.3_Solyc09g005550.3,Ca2+,Solyc07g041640.3,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc05g051830.3_Solyc09g005550.3,Ca2+,Solyc05g051830.3,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc08g007150.1_Solyc09g005550.3,Ca2+,Solyc08g007150.1,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc12g056920.2_Solyc09g005550.3,Ca2+,Solyc12g056920.2,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc04g072707.1_Solyc09g005550.3,Ca2+,Solyc04g072707.1,Solyc09g005550.3,,,,,,,STRING database,Interacting protein
+Solyc01g099620.3_Solyc10g074570.2,Ca2+,Solyc01g099620.3,Solyc10g074570.2,,,,,,,STRING database,Interacting protein
+Solyc08g081690.3_Solyc10g074570.2,Ca2+,Solyc08g081690.3,Solyc10g074570.2,,,,,,,STRING database,Interacting protein
+Solyc03g117980.3_Solyc10g074570.2,Ca2+,Solyc03g117980.3,Solyc10g074570.2,,,,,,,STRING database,Interacting protein
+Solyc01g057275.1_Solyc08g008170.3,Ca2+,Solyc01g057275.1,Solyc08g008170.3,,,,,,,STRING database,Interacting protein
+Solyc12g035520.2_Solyc08g008170.3,Ca2+,Solyc12g035520.2,Solyc08g008170.3,,,,,,,STRING database,Interacting protein
+Solyc01g060140.3_Solyc08g008170.3,Ca2+,Solyc01g060140.3,Solyc08g008170.3,,,,,,,STRING database,Interacting protein
+Solyc05g015650.3_Solyc08g008170.3,Ca2+,Solyc05g015650.3,Solyc08g008170.3,,,,,,,STRING database,Interacting protein
+Solyc12g035520.2_Solyc11g006370.2,Ca2+,Solyc12g035520.2,Solyc11g006370.2,,,,,,,STRING database,Interacting protein
+Solyc08g081690.3_Solyc11g006370.2,Ca2+,Solyc08g081690.3,Solyc11g006370.2,,,,,,,STRING database,Interacting protein
+Solyc01g057275.1_Solyc11g006370.2,Ca2+,Solyc01g057275.1,Solyc11g006370.2,,,,,,,STRING database,Interacting protein
+Solyc05g015650.3_Solyc11g006370.2,Ca2+,Solyc05g015650.3,Solyc11g006370.2,,,,,,,STRING database,Interacting protein
+Solyc01g060140.3_Solyc11g006370.2,Ca2+,Solyc01g060140.3,Solyc11g006370.2,,,,,,,STRING database,Interacting protein
+Solyc03g117980.3_Solyc01g112250.3,Ca2+,Solyc03g117980.3,Solyc01g112250.3,,,,,,,STRING database,Interacting protein
+Solyc06g065620.2_Solyc01g112250.3,Ca2+,Solyc06g065620.2,Solyc01g112250.3,,,,,,,STRING database,Interacting protein
+Solyc01g099620.3_Solyc01g112250.3,Ca2+,Solyc01g099620.3,Solyc01g112250.3,,,,,,,STRING database,Interacting protein
+Solyc08g081690.3_Solyc01g112250.3,Ca2+,Solyc08g081690.3,Solyc01g112250.3,,,,,,,STRING database,Interacting protein
+Solyc06g068690.3_Solyc01g112250.3,Ca2+,Solyc06g068690.3,Solyc01g112250.3,,,,,,,STRING database,Interacting protein
+Solyc01g099620.3_Solyc02g083850.3,Ca2+,Solyc01g099620.3,Solyc02g083850.3,,,,,,,STRING database,Interacting protein
+Solyc03g117980.3_Solyc02g083850.3,Ca2+,Solyc03g117980.3,Solyc02g083850.3,,,,,,,STRING database,Interacting protein
+Solyc01g110340.3_Solyc01g096350.3,Ca2+,Solyc01g110340.3,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc01g106460.3_Solyc01g096350.3,Ca2+,Solyc01g106460.3,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc04g008600.3_Solyc01g096350.3,Ca2+,Solyc04g008600.3,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc11g008520.2_Solyc01g096350.3,Ca2+,Solyc11g008520.2,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc02g091810.2_Solyc01g096350.3,Ca2+,Solyc02g091810.2,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc02g070290.3_Solyc01g096350.3,Ca2+,Solyc02g070290.3,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc06g064590.2_Solyc01g096350.3,Ca2+,Solyc06g064590.2,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc02g021620.3_Solyc01g096350.3,Ca2+,Solyc02g021620.3,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc06g064580.2_Solyc01g096350.3,Ca2+,Solyc06g064580.2,Solyc01g096350.3,,,,,,,STRING database,Interacting protein
+Solyc01g099620.3_Solyc07g064610.3,Ca2+,Solyc01g099620.3,Solyc07g064610.3,,,,,,,STRING database,Interacting protein
+Solyc04g008110.3_Solyc05g015610.3,CTK,Solyc04g008110.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc11g070150.2_Solyc05g015610.3,CTK,Solyc11g070150.2,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc04g016230.3_Solyc05g015610.3,CTK,Solyc04g016230.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc06g084410.3_Solyc05g015610.3,CTK,Solyc06g084410.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc07g043480.1_Solyc05g015610.3,CTK,Solyc07g043480.1,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc01g098400.3_Solyc05g015610.3,CTK,Solyc01g098400.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc04g016220.3_Solyc05g015610.3,CTK,Solyc04g016220.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc04g008310.2_Solyc05g015610.3,CTK,Solyc04g008310.2,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc01g080540.3_Solyc05g015610.3,CTK,Solyc01g080540.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc03g116720.2_Solyc05g015610.3,CTK,Solyc03g116720.2,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc07g047770.3_Solyc05g015610.3,CTK,Solyc07g047770.3,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc08g066350.2_Solyc05g015610.3,CTK,Solyc08g066350.2,Solyc05g015610.3,,,,,,,STRING database,Interacting protein
+Solyc11g070150.2_Solyc07g047770.3,CTK,Solyc11g070150.2,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc04g008110.3_Solyc07g047770.3,CTK,Solyc04g008110.3,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc01g098400.3_Solyc07g047770.3,CTK,Solyc01g098400.3,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc01g080540.3_Solyc07g047770.3,CTK,Solyc01g080540.3,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc08g066350.2_Solyc07g047770.3,CTK,Solyc08g066350.2,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc06g084410.3_Solyc07g047770.3,CTK,Solyc06g084410.3,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc05g008805.1_Solyc07g047770.3,CTK,Solyc05g008805.1,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc05g015610.3_Solyc07g047770.3,CTK,Solyc05g015610.3,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc03g116720.2_Solyc07g047770.3,CTK,Solyc03g116720.2,Solyc07g047770.3,,,,,,,STRING database,Interacting protein
+Solyc11g070150.2_Solyc04g008110.3,CTK,Solyc11g070150.2,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc09g064820.1_Solyc04g008110.3,CTK,Solyc09g064820.1,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc01g098400.3_Solyc04g008110.3,CTK,Solyc01g098400.3,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc08g069180.3_Solyc04g008110.3,CTK,Solyc08g069180.3,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc01g080540.3_Solyc04g008110.3,CTK,Solyc01g080540.3,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc08g006145.1_Solyc04g008110.3,CTK,Solyc08g006145.1,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc08g066350.2_Solyc04g008110.3,CTK,Solyc08g066350.2,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc07g047770.3_Solyc04g008110.3,CTK,Solyc07g047770.3,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc06g084410.3_Solyc04g008110.3,CTK,Solyc06g084410.3,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc05g015610.3_Solyc04g008110.3,CTK,Solyc05g015610.3,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc03g116720.2_Solyc04g008110.3,CTK,Solyc03g116720.2,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc06g084320.1_Solyc04g008110.3,CTK,Solyc06g084320.1,Solyc04g008110.3,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc05g055070.3,ET,Solyc09g009090.3,Solyc05g055070.3,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc05g055070.3,ET,Solyc10g083610.2,Solyc05g055070.3,,,,,,,STRING database,Interacting protein
+Solyc09g075440.3_Solyc06g053710.3,ET,Solyc09g075440.3,Solyc06g053710.3,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc06g053710.3,ET,Solyc10g083610.2,Solyc06g053710.3,,,,,,,STRING database,Interacting protein
+Solyc08g065320.3_Solyc06g053710.3,ET,Solyc08g065320.3,Solyc06g053710.3,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc06g053710.3,ET,Solyc09g009090.3,Solyc06g053710.3,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc11g006180.2,ET,Solyc10g083610.2,Solyc11g006180.2,,,,,,,STRING database,Interacting protein
+Solyc08g065320.3_Solyc11g006180.2,ET,Solyc08g065320.3,Solyc11g006180.2,,,,,,,STRING database,Interacting protein
+Solyc01g096810.3_Solyc11g006180.2,ET,Solyc01g096810.3,Solyc11g006180.2,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc11g006180.2,ET,Solyc09g009090.3,Solyc11g006180.2,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc09g089610.3,ET,Solyc10g083610.2,Solyc09g089610.3,,,,,,,STRING database,Interacting protein
+Solyc01g104340.2_Solyc09g089610.3,ET,Solyc01g104340.2,Solyc09g089610.3,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc09g089610.3,ET,Solyc09g009090.3,Solyc09g089610.3,,,,,,,STRING database,Interacting protein
+Solyc07g006180.3_Solyc09g075440.3,ET,Solyc07g006180.3,Solyc09g075440.3,,,,,,,19036844,Interacting protein
+Solyc02g062420.3_Solyc09g075440.3,ET,Solyc02g062420.3,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc01g104340.2_Solyc09g075440.3,ET,Solyc01g104340.2,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc06g053710.3_Solyc09g075440.3,ET,Solyc06g053710.3,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc08g065320.3_Solyc09g075440.3,ET,Solyc08g065320.3,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc09g075440.3,ET,Solyc10g083610.2,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc01g095080.3_Solyc09g075440.3,ET,Solyc01g095080.3,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc09g075440.3,ET,Solyc09g009090.3,Solyc09g075440.3,,,,,,,STRING database,Interacting protein
+Solyc07g006180.3_Solyc12g011330.3,ET,Solyc07g006180.3,Solyc12g011330.3,,,,,,,19036844,Interacting protein
+Solyc05g052620.3_Solyc12g011330.3,ET,Solyc05g052620.3,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc12g009560.2_Solyc12g011330.3,ET,Solyc12g009560.2,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc02g062420.3_Solyc12g011330.3,ET,Solyc02g062420.3,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc09g007870.3_Solyc12g011330.3,ET,Solyc09g007870.3,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc02g063541.1_Solyc12g011330.3,ET,Solyc02g063541.1,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc01g104340.2_Solyc12g011330.3,ET,Solyc01g104340.2,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc01g097980.3_Solyc12g011330.3,ET,Solyc01g097980.3,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc12g011330.3,ET,Solyc10g083610.2,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc08g065320.3_Solyc12g011330.3,ET,Solyc08g065320.3,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc12g011330.3,ET,Solyc09g009090.3,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc06g073720.2_Solyc12g011330.3,ET,Solyc06g073720.2,Solyc12g011330.3,,,,,,,STRING database,Interacting protein
+Solyc09g007870.3_Solyc07g056580.3,ET,Solyc09g007870.3,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc02g063541.1_Solyc07g056580.3,ET,Solyc02g063541.1,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc12g009560.2_Solyc07g056580.3,ET,Solyc12g009560.2,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc01g097980.3_Solyc07g056580.3,ET,Solyc01g097980.3,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc06g073720.2_Solyc07g056580.3,ET,Solyc06g073720.2,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc07g053170.3_Solyc02g068820.2,flg22,Solyc07g053170.3,Solyc02g068820.2,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc02g068820.2,flg22,Solyc01g104970.3,Solyc02g068820.2,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc02g068820.2,flg22,Solyc10g047140.2,Solyc02g068820.2,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc03g006080.3,flg22,Solyc01g104970.3,Solyc03g006080.3,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc03g006080.3,flg22,Solyc10g047140.2,Solyc03g006080.3,,,,,,,STRING database,Interacting protein
+Solyc07g053170.3_Solyc03g006080.3,flg22,Solyc07g053170.3,Solyc03g006080.3,,,,,,,STRING database,Interacting protein
+Solyc07g053170.3_Solyc12g008400.2,flg22,Solyc07g053170.3,Solyc12g008400.2,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc12g008400.2,flg22,Solyc10g047140.2,Solyc12g008400.2,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc12g008400.2,flg22,Solyc01g104970.3,Solyc12g008400.2,,,,,,,STRING database,Interacting protein
+Solyc07g053170.3_Solyc04g015980.3,flg22,Solyc07g053170.3,Solyc04g015980.3,,,,,,,STRING database,Interacting protein
+Solyc03g007260.3_Solyc04g015980.3,flg22,Solyc03g007260.3,Solyc04g015980.3,,,,,,,STRING database,Interacting protein
+Solyc07g064590.3_Solyc04g015980.3,flg22,Solyc07g064590.3,Solyc04g015980.3,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc04g015980.3,flg22,Solyc01g104970.3,Solyc04g015980.3,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc04g015980.3,flg22,Solyc10g047140.2,Solyc04g015980.3,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc02g072393.1,flg22,Solyc10g047140.2,Solyc02g072393.1,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc02g072393.1,flg22,Solyc01g104970.3,Solyc02g072393.1,,,,,,,STRING database,Interacting protein
+Solyc07g053170.3_Solyc02g072393.1,flg22,Solyc07g053170.3,Solyc02g072393.1,,,,,,,STRING database,Interacting protein
+Solyc11g011260.1_Solyc09g074270.3,GA,Solyc11g011260.1,Solyc09g074270.3,,,,,,,STRING database,Interacting protein
+Solyc01g098390.3_Solyc09g074270.3,GA,Solyc01g098390.3,Solyc09g074270.3,,,,,,,STRING database,Interacting protein
+Solyc10g086370.2_Solyc09g074270.3,GA,Solyc10g086370.2,Solyc09g074270.3,,,,,,,STRING database,Interacting protein
+Solyc05g052980.3_Solyc09g074270.3,GA,Solyc05g052980.3,Solyc09g074270.3,,,,,,,STRING database,Interacting protein
+Solyc11g011260.1_Solyc01g098390.3,GA,Solyc11g011260.1,Solyc01g098390.3,,,,,,,STRING database,Interacting protein
+Solyc09g074270.3_Solyc01g098390.3,GA,Solyc09g074270.3,Solyc01g098390.3,,,,,,,STRING database,Interacting protein
+Solyc10g086370.2_Solyc01g098390.3,GA,Solyc10g086370.2,Solyc01g098390.3,,,,,,,STRING database,Interacting protein
+Solyc09g009980.2_Solyc01g111310.3,IAA,Solyc09g009980.2,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc04g052970.2_Solyc01g111310.3,IAA,Solyc04g052970.2,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc06g053260.1_Solyc01g111310.3,IAA,Solyc06g053260.1,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc01g111010.3_Solyc01g111310.3,IAA,Solyc01g111010.3,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc01g110780.1_Solyc01g111310.3,IAA,Solyc01g110780.1,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc01g110710.3_Solyc01g111310.3,IAA,Solyc01g110710.3,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc01g110920.3_Solyc01g111310.3,IAA,Solyc01g110920.3,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc01g110660.3_Solyc01g111310.3,IAA,Solyc01g110660.3,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc10g054733.1_Solyc01g111310.3,IAA,Solyc10g054733.1,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc01g110800.3_Solyc01g111310.3,IAA,Solyc01g110800.3,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc06g062920.3_Solyc01g111310.3,IAA,Solyc06g062920.3,Solyc01g111310.3,,,,,,,STRING database,Interacting protein
+Solyc06g062920.3_Solyc11g013310.2,IAA,Solyc06g062920.3,Solyc11g013310.2,,,,,,,STRING database,Interacting protein
+Solyc06g075690.3_Solyc11g013310.2,IAA,Solyc06g075690.3,Solyc11g013310.2,,,,,,,STRING database,Interacting protein
+Solyc09g075420.3_Solyc11g013310.2,IAA,Solyc09g075420.3,Solyc11g013310.2,,,,,,,STRING database,Interacting protein
+Solyc06g075690.3_Solyc10g076790.2,IAA,Solyc06g075690.3,Solyc10g076790.2,,,,,,,STRING database,Interacting protein
+Solyc06g062920.3_Solyc10g076790.2,IAA,Solyc06g062920.3,Solyc10g076790.2,,,,,,,STRING database,Interacting protein
+Solyc09g075420.3_Solyc10g076790.2,IAA,Solyc09g075420.3,Solyc10g076790.2,,,,,,,STRING database,Interacting protein
+Solyc10g078370.2_Solyc09g014380.3,IAA,Solyc10g078370.2,Solyc09g014380.3,,,,,,,STRING database,Interacting protein
+Solyc04g007690.3_Solyc09g014380.3,IAA,Solyc04g007690.3,Solyc09g014380.3,,,,,,,STRING database,Interacting protein
+Solyc06g062920.3_Solyc09g014380.3,IAA,Solyc06g062920.3,Solyc09g014380.3,,,,,,,STRING database,Interacting protein
+Solyc07g066250.1_Solyc09g014380.3,IAA,Solyc07g066250.1,Solyc09g014380.3,,,,,,,STRING database,Interacting protein
+Solyc09g075420.3_Solyc10g055260.2,IAA,Solyc09g075420.3,Solyc10g055260.2,,,,,,,STRING database,Interacting protein
+Solyc06g075690.3_Solyc10g055260.2,IAA,Solyc06g075690.3,Solyc10g055260.2,,,,,,,STRING database,Interacting protein
+Solyc06g062920.3_Solyc10g055260.2,IAA,Solyc06g062920.3,Solyc10g055260.2,,,,,,,STRING database,Interacting protein
+Solyc12g009220.2_Solyc05g052620.3,JA,Solyc12g009220.2,Solyc05g052620.3,,,,,,,18458331,Interacting protein
+Solyc01g005440.3_Solyc05g052620.3,JA,Solyc01g005440.3,Solyc05g052620.3,,,,,,,18458331,Interacting protein
+Solyc01g099160.3_Solyc05g052620.3,JA,Solyc01g099160.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g099180.3_Solyc05g052620.3,JA,Solyc01g099180.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g099200.3_Solyc05g052620.3,JA,Solyc01g099200.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc07g042170.3_Solyc05g052620.3,JA,Solyc07g042170.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc03g118540.3_Solyc05g052620.3,JA,Solyc03g118540.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc09g007870.3_Solyc05g052620.3,JA,Solyc09g007870.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc03g122340.3_Solyc05g052620.3,JA,Solyc03g122340.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc02g085730.3_Solyc05g052620.3,JA,Solyc02g085730.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc05g014790.3_Solyc05g052620.3,JA,Solyc05g014790.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc12g049400.2_Solyc05g052620.3,JA,Solyc12g049400.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g006540.3_Solyc05g052620.3,JA,Solyc01g006540.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g099190.3_Solyc05g052620.3,JA,Solyc01g099190.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc12g011040.2_Solyc05g052620.3,JA,Solyc12g011040.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc12g009120.2_Solyc05g052620.3,JA,Solyc12g009120.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc12g011330.3_Solyc05g052620.3,JA,Solyc12g011330.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc06g005170.3_Solyc05g052620.3,JA,Solyc06g005170.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g103600.3_Solyc05g052620.3,JA,Solyc01g103600.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc11g011030.2_Solyc05g052620.3,JA,Solyc11g011030.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc11g042930.2_Solyc05g052620.3,JA,Solyc11g042930.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g009680.3_Solyc05g052620.3,JA,Solyc01g009680.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g067100.3_Solyc05g052620.3,JA,Solyc01g067100.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc03g122190.3_Solyc05g052620.3,JA,Solyc03g122190.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g009740.2_Solyc05g052620.3,JA,Solyc01g009740.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc09g074680.3_Solyc05g052620.3,JA,Solyc09g074680.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc07g040690.3_Solyc05g052620.3,JA,Solyc07g040690.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc09g075860.3_Solyc05g052620.3,JA,Solyc09g075860.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc09g055900.3_Solyc05g052620.3,JA,Solyc09g055900.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc08g029000.3_Solyc05g052620.3,JA,Solyc08g029000.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc07g007870.3_Solyc05g052620.3,JA,Solyc07g007870.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc04g079730.1_Solyc05g052620.3,JA,Solyc04g079730.1,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc03g097820.2_Solyc05g052620.3,JA,Solyc03g097820.2,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc08g076930.1_Solyc05g052620.3,JA,Solyc08g076930.1,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc01g006560.3_Solyc05g052620.3,JA,Solyc01g006560.3,Solyc05g052620.3,,,,,,,STRING database,Interacting protein
+Solyc00g282510.2_Solyc07g040690.3,SA,Solyc00g282510.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc11g064950.2_Solyc07g040690.3,SA,Solyc11g064950.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc05g056170.3_Solyc07g040690.3,SA,Solyc05g056170.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc03g036470.2_Solyc07g040690.3,SA,Solyc03g036470.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc08g076930.1_Solyc07g040690.3,SA,Solyc08g076930.1,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc09g007900.3_Solyc07g040690.3,SA,Solyc09g007900.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc01g100940.2_Solyc07g040690.3,SA,Solyc01g100940.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc09g007020.2_Solyc07g040690.3,SA,Solyc09g007020.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc03g122340.3_Solyc07g040690.3,SA,Solyc03g122340.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc09g007870.3_Solyc07g040690.3,SA,Solyc09g007870.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc10g011920.2_Solyc07g040690.3,SA,Solyc10g011920.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc08g080650.2_Solyc07g040690.3,SA,Solyc08g080650.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc09g007910.3_Solyc07g040690.3,SA,Solyc09g007910.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc05g052620.3_Solyc07g040690.3,SA,Solyc05g052620.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc04g054320.3_Solyc07g040690.3,SA,Solyc04g054320.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc10g080770.2_Solyc07g040690.3,SA,Solyc10g080770.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc12g056850.2_Solyc07g040690.3,SA,Solyc12g056850.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc04g072460.3_Solyc07g040690.3,SA,Solyc04g072460.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc06g071030.3_Solyc07g040690.3,SA,Solyc06g071030.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc10g086180.2_Solyc07g040690.3,SA,Solyc10g086180.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc09g007020.2_Solyc07g040690.3,SA,Solyc09g007020.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc03g095770.3_Solyc07g040690.3,SA,Solyc03g095770.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc04g011670.3_Solyc07g040690.3,SA,Solyc04g011670.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc06g071280.3_Solyc07g040690.3,SA,Solyc06g071280.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc09g007910.3_Solyc07g040690.3,SA,Solyc09g007910.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc10g080780.2_Solyc07g040690.3,SA,Solyc10g080780.2,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc01g008730.3_Solyc07g040690.3,SA,Solyc01g008730.3,Solyc07g040690.3,,,,,,,STRING database,Interacting protein
+Solyc11g064950.2_Solyc02g069310.3,SA,Solyc11g064950.2,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc04g054320.3_Solyc02g069310.3,SA,Solyc04g054320.3,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc10g080770.2_Solyc02g069310.3,SA,Solyc10g080770.2,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc12g056850.2_Solyc02g069310.3,SA,Solyc12g056850.2,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc04g011670.3_Solyc02g069310.3,SA,Solyc04g011670.3,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc01g008730.3_Solyc02g069310.3,SA,Solyc01g008730.3,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc10g080780.2_Solyc02g069310.3,SA,Solyc10g080780.2,Solyc02g069310.3,,,,,,,STRING database,Interacting protein
+Solyc11g064950.2_Solyc07g044980.3,SA,Solyc11g064950.2,Solyc07g044980.3,,,,,,,STRING database,Interacting protein
+Solyc10g080770.2_Solyc07g044980.3,SA,Solyc10g080770.2,Solyc07g044980.3,,,,,,,STRING database,Interacting protein
+Solyc10g080780.2_Solyc07g044980.3,SA,Solyc10g080780.2,Solyc07g044980.3,,,,,,,STRING database,Interacting protein
+Solyc01g008730.3_Solyc07g044980.3,SA,Solyc01g008730.3,Solyc07g044980.3,,,,,,,STRING database,Interacting protein
+Solyc12g005620.1_Solyc07g008630.1,,Solyc12g005620.1,Solyc07g008630.1,,,,,,,STRING database,Interacting protein
+Solyc07g008620.1_Solyc07g008630.1,,Solyc07g008620.1,Solyc07g008630.1,,,,,,,STRING database,Interacting protein
+Solyc12g005950.2_Solyc01g059870.3,,Solyc12g005950.2,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc11g070100.2_Solyc01g059870.3,,Solyc11g070100.2,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc01g097770.3_Solyc01g059870.3,,Solyc01g097770.3,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc04g071990.3_Solyc01g059870.3,,Solyc04g071990.3,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc01g102300.3_Solyc01g059870.3,,Solyc01g102300.3,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc12g095900.2_Solyc01g059870.3,,Solyc12g095900.2,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc12g056650.2_Solyc01g059870.3,,Solyc12g056650.2,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc08g061130.3_Solyc01g059870.3,,Solyc08g061130.3,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc12g057040.2_Solyc01g059870.3,,Solyc12g057040.2,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc06g062480.3_Solyc01g059870.3,,Solyc06g062480.3,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc04g074180.3_Solyc01g059870.3,,Solyc04g074180.3,Solyc01g059870.3,,,,,,,STRING database,Interacting protein
+Solyc08g066120.3_Solyc02g086600.3,,Solyc08g066120.3,Solyc02g086600.3,,,,,,,STRING database,Interacting protein
+Solyc09g010870.3_Solyc02g086600.3,,Solyc09g010870.3,Solyc02g086600.3,,,,,,,STRING database,Interacting protein
+Solyc00g112930.3_Solyc02g091840.3,,Solyc00g112930.3,Solyc02g091840.3,,,,,,,STRING database,Interacting protein
+Solyc01g087610.3_Solyc02g091840.3,,Solyc01g087610.3,Solyc02g091840.3,,,,,,,STRING database,Interacting protein
+Solyc01g090460.3_Solyc02g091840.3,,Solyc01g090460.3,Solyc02g091840.3,,,,,,,STRING database,Interacting protein
+Solyc06g082090.3_Solyc10g047140.2,,Solyc06g082090.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc03g006080.3_Solyc10g047140.2,,Solyc03g006080.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc01g104970.3_Solyc10g047140.2,,Solyc01g104970.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc11g064890.2_Solyc10g047140.2,,Solyc11g064890.2,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc03g006100.3_Solyc10g047140.2,,Solyc03g006100.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc02g072440.3_Solyc10g047140.2,,Solyc02g072440.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc02g070910.2_Solyc10g047140.2,,Solyc02g070910.2,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc12g099830.2_Solyc10g047140.2,,Solyc12g099830.2,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc04g082260.3_Solyc10g047140.2,,Solyc04g082260.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc04g051510.1_Solyc10g047140.2,,Solyc04g051510.1,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc02g072393.1_Solyc10g047140.2,,Solyc02g072393.1,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc04g079110.1_Solyc10g047140.2,,Solyc04g079110.1,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc12g008400.2_Solyc10g047140.2,,Solyc12g008400.2,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc04g015980.3_Solyc10g047140.2,,Solyc04g015980.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc02g068820.2_Solyc10g047140.2,,Solyc02g068820.2,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc01g080880.3_Solyc10g047140.2,,Solyc01g080880.3,Solyc10g047140.2,,,,,,,STRING database,Interacting protein
+Solyc02g068820.2_Solyc01g104970.3,,Solyc02g068820.2,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc01g080880.3_Solyc01g104970.3,,Solyc01g080880.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc04g015980.3_Solyc01g104970.3,,Solyc04g015980.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc02g072393.1_Solyc01g104970.3,,Solyc02g072393.1,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc12g008400.2_Solyc01g104970.3,,Solyc12g008400.2,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc04g079110.1_Solyc01g104970.3,,Solyc04g079110.1,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc12g099830.2_Solyc01g104970.3,,Solyc12g099830.2,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc10g047140.2_Solyc01g104970.3,,Solyc10g047140.2,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc04g051510.1_Solyc01g104970.3,,Solyc04g051510.1,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc04g082260.3_Solyc01g104970.3,,Solyc04g082260.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc11g064890.2_Solyc01g104970.3,,Solyc11g064890.2,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc02g072440.3_Solyc01g104970.3,,Solyc02g072440.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc02g070910.2_Solyc01g104970.3,,Solyc02g070910.2,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc03g006100.3_Solyc01g104970.3,,Solyc03g006100.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc03g006080.3_Solyc01g104970.3,,Solyc03g006080.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc06g082090.3_Solyc01g104970.3,,Solyc06g082090.3,Solyc01g104970.3,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc02g068300.3,,Solyc02g069020.3,Solyc02g068300.3,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc02g068300.3,,Solyc02g031750.3,Solyc02g068300.3,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc03g112310.1,,Solyc02g031750.3,Solyc03g112310.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc03g112310.1,,Solyc02g069020.3,Solyc03g112310.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc07g065610.1,,Solyc02g069020.3,Solyc07g065610.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc07g065610.1,,Solyc02g031750.3,Solyc07g065610.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc10g084250.1,,Solyc02g069020.3,Solyc10g084250.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc10g084250.1,,Solyc02g031750.3,Solyc10g084250.1,,,,,,,STRING database,Interacting protein
+Solyc04g074180.3_Solyc07g045480.3,,Solyc04g074180.3,Solyc07g045480.3,,,,,,,STRING database,Interacting protein
+Solyc09g009090.3_Solyc07g056580.3,,Solyc09g009090.3,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc06g073720.2_Solyc07g056580.3,,Solyc06g073720.2,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc10g083610.2_Solyc07g056580.3,,Solyc10g083610.2,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc01g104340.2_Solyc07g056580.3,,Solyc01g104340.2,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc02g062420.3_Solyc07g056580.3,,Solyc02g062420.3,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc12g009560.2_Solyc07g056580.3,,Solyc12g009560.2,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc02g063541.1_Solyc07g056580.3,,Solyc02g063541.1,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc09g007870.3_Solyc07g056580.3,,Solyc09g007870.3,Solyc07g056580.3,,,,,,,STRING database,Interacting protein
+Solyc07g008630.1_Solyc07g008620.1,,Solyc07g008630.1,Solyc07g008620.1,,,,,,,STRING database,Interacting protein
+Solyc12g005620.1_Solyc07g008620.1,,Solyc12g005620.1,Solyc07g008620.1,,,,,,,STRING database,Interacting protein
+Solyc03g044140.3_Solyc01g005300.3,,Solyc03g044140.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc02g076710.3_Solyc01g005300.3,,Solyc02g076710.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc04g080880.3_Solyc01g005300.3,,Solyc04g080880.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc12g056650.2_Solyc01g005300.3,,Solyc12g056650.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc03g044280.2_Solyc01g005300.3,,Solyc03g044280.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc04g071990.3_Solyc01g005300.3,,Solyc04g071990.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc03g044230.1_Solyc01g005300.3,,Solyc03g044230.1,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc02g064700.3_Solyc01g005300.3,,Solyc02g064700.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc05g055750.3_Solyc01g005300.3,,Solyc05g055750.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc03g044240.2_Solyc01g005300.3,,Solyc03g044240.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc12g088670.2_Solyc01g005300.3,,Solyc12g088670.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc02g076730.2_Solyc01g005300.3,,Solyc02g076730.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc02g093040.3_Solyc01g005300.3,,Solyc02g093040.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc12g088670.2_Solyc01g005300.3,,Solyc12g088670.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc03g111330.3_Solyc01g005300.3,,Solyc03g111330.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc12g099380.2_Solyc01g005300.3,,Solyc12g099380.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc02g076690.3_Solyc01g005300.3,,Solyc02g076690.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc10g044670.2_Solyc01g005300.3,,Solyc10g044670.2,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc04g078540.3_Solyc01g005300.3,,Solyc04g078540.3,Solyc01g005300.3,,,,,,,STRING database,Interacting protein
+Solyc10g086010.2_Solyc01g091580.3,,Solyc10g086010.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc10g033560.2_Solyc01g091580.3,,Solyc10g033560.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g082090.3_Solyc01g091580.3,,Solyc02g082090.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc05g009370.3_Solyc01g091580.3,,Solyc05g009370.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc09g009940.3_Solyc01g091580.3,,Solyc09g009940.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc08g078010.3_Solyc01g091580.3,,Solyc08g078010.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc07g008660.3_Solyc01g091580.3,,Solyc07g008660.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g062830.2_Solyc01g091580.3,,Solyc02g062830.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g078010.3_Solyc01g091580.3,,Solyc02g078010.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc12g010350.2_Solyc01g091580.3,,Solyc12g010350.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc00g111170.2_Solyc01g091580.3,,Solyc00g111170.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc11g071320.2_Solyc01g091580.3,,Solyc11g071320.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc03g112450.3_Solyc01g091580.3,,Solyc03g112450.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc06g082870.3_Solyc01g091580.3,,Solyc06g082870.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc06g071720.1_Solyc01g091580.3,,Solyc06g071720.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g062810.3_Solyc01g091580.3,,Solyc02g062810.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc06g007670.3_Solyc01g091580.3,,Solyc06g007670.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc01g008340.3_Solyc01g091580.3,,Solyc01g008340.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc05g053440.3_Solyc01g091580.3,,Solyc05g053440.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc01g065970.1_Solyc01g091580.3,,Solyc01g065970.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc01g047593.1_Solyc01g091580.3,,Solyc01g047593.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc04g080630.3_Solyc01g091580.3,,Solyc04g080630.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc04g074300.3_Solyc01g091580.3,,Solyc04g074300.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc09g007560.3_Solyc01g091580.3,,Solyc09g007560.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc08g082740.3_Solyc01g091580.3,,Solyc08g082740.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc11g043150.2_Solyc01g091580.3,,Solyc11g043150.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc04g063290.3_Solyc01g091580.3,,Solyc04g063290.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g064670.1_Solyc01g091580.3,,Solyc02g064670.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc10g033575.1_Solyc01g091580.3,,Solyc10g033575.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc07g006520.3_Solyc01g091580.3,,Solyc07g006520.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc00g017550.2_Solyc01g091580.3,,Solyc00g017550.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc03g044000.1_Solyc01g091580.3,,Solyc03g044000.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc12g010930.2_Solyc01g091580.3,,Solyc12g010930.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc00g017540.2_Solyc01g091580.3,,Solyc00g017540.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc04g048930.1_Solyc01g091580.3,,Solyc04g048930.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc06g053385.1_Solyc01g091580.3,,Solyc06g053385.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc11g066410.2_Solyc01g091580.3,,Solyc11g066410.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g092430.1_Solyc01g091580.3,,Solyc02g092430.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc12g098330.2_Solyc01g091580.3,,Solyc12g098330.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc01g047597.1_Solyc01g091580.3,,Solyc01g047597.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc03g112360.1_Solyc01g091580.3,,Solyc03g112360.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc10g019285.1_Solyc01g091580.3,,Solyc10g019285.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc11g062270.2_Solyc01g091580.3,,Solyc11g062270.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc05g032880.3_Solyc01g091580.3,,Solyc05g032880.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc11g068820.2_Solyc01g091580.3,,Solyc11g068820.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc12g009990.2_Solyc01g091580.3,,Solyc12g009990.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc01g047590.2_Solyc01g091580.3,,Solyc01g047590.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc02g062840.1_Solyc01g091580.3,,Solyc02g062840.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc01g047580.1_Solyc01g091580.3,,Solyc01g047580.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc12g099820.1_Solyc01g091580.3,,Solyc12g099820.1,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc11g066110.2_Solyc01g091580.3,,Solyc11g066110.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc04g016390.2_Solyc01g091580.3,,Solyc04g016390.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc04g080150.2_Solyc01g091580.3,,Solyc04g080150.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc03g093970.3_Solyc01g091580.3,,Solyc03g093970.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc10g084350.2_Solyc01g091580.3,,Solyc10g084350.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc10g061970.2_Solyc01g091580.3,,Solyc10g061970.2,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc09g007250.3_Solyc01g091580.3,,Solyc09g007250.3,Solyc01g091580.3,,,,,,,STRING database,Interacting protein
+Solyc12g057040.2_Solyc01g097770.3,,Solyc12g057040.2,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc01g059870.3_Solyc01g097770.3,,Solyc01g059870.3,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc08g061130.3_Solyc01g097770.3,,Solyc08g061130.3,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc10g044670.2_Solyc01g097770.3,,Solyc10g044670.2,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc04g074180.3_Solyc01g097770.3,,Solyc04g074180.3,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc08g074270.3_Solyc01g097770.3,,Solyc08g074270.3,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc09g090100.3_Solyc01g097770.3,,Solyc09g090100.3,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc12g005950.2_Solyc01g097770.3,,Solyc12g005950.2,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc02g071260.3_Solyc01g097770.3,,Solyc02g071260.3,Solyc01g097770.3,,,,,,,STRING database,Interacting protein
+Solyc09g090130.3_Solyc01g106160.2,,Solyc09g090130.3,Solyc01g106160.2,,,,,,,STRING database,Interacting protein
+Solyc02g080120.2_Solyc01g106160.2,,Solyc02g080120.2,Solyc01g106160.2,,,,,,,STRING database,Interacting protein
+Solyc06g082030.3_Solyc01g106160.2,,Solyc06g082030.3,Solyc01g106160.2,,,,,,,STRING database,Interacting protein
+Solyc09g075040.3_Solyc02g072120.3,,Solyc09g075040.3,Solyc02g072120.3,,,,,,,STRING database,Interacting protein
+Solyc01g109540.3_Solyc02g072120.3,,Solyc01g109540.3,Solyc02g072120.3,,,,,,,STRING database,Interacting protein
+Solyc04g074180.3_Solyc02g071260.3,,Solyc04g074180.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc08g074270.3_Solyc02g071260.3,,Solyc08g074270.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc09g090100.3_Solyc02g071260.3,,Solyc09g090100.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc08g007370.3_Solyc02g071260.3,,Solyc08g007370.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc01g058450.3_Solyc02g071260.3,,Solyc01g058450.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc12g057040.2_Solyc02g071260.3,,Solyc12g057040.2,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc08g061130.3_Solyc02g071260.3,,Solyc08g061130.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc12g056650.2_Solyc02g071260.3,,Solyc12g056650.2,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc04g071990.3_Solyc02g071260.3,,Solyc04g071990.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc01g097770.3_Solyc02g071260.3,,Solyc01g097770.3,Solyc02g071260.3,,,,,,,STRING database,Interacting protein
+Solyc02g084850.3_Solyc03g112730.3,,Solyc02g084850.3,Solyc03g112730.3,,,,,,,STRING database,Interacting protein
+Solyc06g082030.3_Solyc05g005070.3,,Solyc06g082030.3,Solyc05g005070.3,,,,,,,STRING database,Interacting protein
+Solyc02g080120.2_Solyc05g005070.3,,Solyc02g080120.2,Solyc05g005070.3,,,,,,,STRING database,Interacting protein
+Solyc01g102300.3_Solyc05g053410.3,,Solyc01g102300.3,Solyc05g053410.3,,,,,,,STRING database,Interacting protein
+Solyc12g057040.2_Solyc05g053410.3,,Solyc12g057040.2,Solyc05g053410.3,,,,,,,STRING database,Interacting protein
+Solyc04g074180.3_Solyc05g053410.3,,Solyc04g074180.3,Solyc05g053410.3,,,,,,,STRING database,Interacting protein
+Solyc04g014460.3_Solyc08g060950.2,,Solyc04g014460.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc07g066060.3_Solyc08g060950.2,,Solyc07g066060.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc07g054200.3_Solyc08g060950.2,,Solyc07g054200.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc08g079490.3_Solyc08g060950.2,,Solyc08g079490.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g008990.3_Solyc08g060950.2,,Solyc01g008990.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc08g007490.3_Solyc08g060950.2,,Solyc08g007490.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc12g036165.1_Solyc08g060950.2,,Solyc12g036165.1,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc03g098450.3_Solyc08g060950.2,,Solyc03g098450.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc09g075130.3_Solyc08g060950.2,,Solyc09g075130.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc11g033280.2_Solyc08g060950.2,,Solyc11g033280.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc10g047000.2_Solyc08g060950.2,,Solyc10g047000.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc11g010310.2_Solyc08g060950.2,,Solyc11g010310.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc10g005530.3_Solyc08g060950.2,,Solyc10g005530.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g009090.3_Solyc08g060950.2,,Solyc01g009090.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc09g007090.3_Solyc08g060950.2,,Solyc09g007090.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc06g065475.1_Solyc08g060950.2,,Solyc06g065475.1,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc04g078830.3_Solyc08g060950.2,,Solyc04g078830.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc12g089010.2_Solyc08g060950.2,,Solyc12g089010.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc04g074040.3_Solyc08g060950.2,,Solyc04g074040.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc04g014425.1_Solyc08g060950.2,,Solyc04g014425.1,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc05g017893.1_Solyc08g060950.2,,Solyc05g017893.1,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g086980.3_Solyc08g060950.2,,Solyc01g086980.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc10g085970.2_Solyc08g060950.2,,Solyc10g085970.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc11g072180.2_Solyc08g060950.2,,Solyc11g072180.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g095790.3_Solyc08g060950.2,,Solyc01g095790.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc02g084340.2_Solyc08g060950.2,,Solyc02g084340.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc09g030390.3_Solyc08g060950.2,,Solyc09g030390.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc07g040780.3_Solyc08g060950.2,,Solyc07g040780.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc06g072290.3_Solyc08g060950.2,,Solyc06g072290.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc10g076910.2_Solyc08g060950.2,,Solyc10g076910.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc05g017890.3_Solyc08g060950.2,,Solyc05g017890.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc09g018970.1_Solyc08g060950.2,,Solyc09g018970.1,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc02g090750.3_Solyc08g060950.2,,Solyc02g090750.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc10g037850.1_Solyc08g060950.2,,Solyc10g037850.1,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc10g086400.2_Solyc08g060950.2,,Solyc10g086400.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g105140.3_Solyc08g060950.2,,Solyc01g105140.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc11g011130.2_Solyc08g060950.2,,Solyc11g011130.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g096600.3_Solyc08g060950.2,,Solyc01g096600.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc01g100500.3_Solyc08g060950.2,,Solyc01g100500.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc03g093680.3_Solyc08g060950.2,,Solyc03g093680.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc11g073280.2_Solyc08g060950.2,,Solyc11g073280.2,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc02g062620.3_Solyc08g060950.2,,Solyc02g062620.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc04g014210.3_Solyc08g060950.2,,Solyc04g014210.3,Solyc08g060950.2,,,,,,,STRING database,Interacting protein
+Solyc03g058920.3_Solyc08g074760.3,,Solyc03g058920.3,Solyc08g074760.3,,,,,,,STRING database,Interacting protein
+Solyc02g067460.3_Solyc08g074760.3,,Solyc02g067460.3,Solyc08g074760.3,,,,,,,STRING database,Interacting protein
+Solyc09g075040.3_Solyc09g091900.3,,Solyc09g075040.3,Solyc09g091900.3,,,,,,,STRING database,Interacting protein
+Solyc01g097770.3_Solyc10g044670.2,,Solyc01g097770.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc04g071990.3_Solyc10g044670.2,,Solyc04g071990.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc12g056650.2_Solyc10g044670.2,,Solyc12g056650.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc01g005300.3_Solyc10g044670.2,,Solyc01g005300.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc01g102300.3_Solyc10g044670.2,,Solyc01g102300.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc08g061130.3_Solyc10g044670.2,,Solyc08g061130.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc08g007370.3_Solyc10g044670.2,,Solyc08g007370.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc12g057040.2_Solyc10g044670.2,,Solyc12g057040.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc02g021650.3_Solyc10g044670.2,,Solyc02g021650.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc11g011260.1_Solyc10g044670.2,,Solyc11g011260.1,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc04g074180.3_Solyc10g044670.2,,Solyc04g074180.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc06g065520.3_Solyc10g044670.2,,Solyc06g065520.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc10g086560.2_Solyc10g044670.2,,Solyc10g086560.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc12g005950.2_Solyc10g044670.2,,Solyc12g005950.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc00g027650.1_Solyc10g044670.2,,Solyc00g027650.1,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc02g021470.3_Solyc10g044670.2,,Solyc02g021470.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc11g011980.2_Solyc10g044670.2,,Solyc11g011980.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc01g058450.3_Solyc10g044670.2,,Solyc01g058450.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc12g042910.2_Solyc10g044670.2,,Solyc12g042910.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc09g090100.3_Solyc10g044670.2,,Solyc09g090100.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc08g074270.3_Solyc10g044670.2,,Solyc08g074270.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc01g056340.3_Solyc10g044670.2,,Solyc01g056340.3,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc03g097820.2_Solyc10g044670.2,,Solyc03g097820.2,Solyc10g044670.2,,,,,,,STRING database,Interacting protein
+Solyc10g084350.2_Solyc12g009990.2,,Solyc10g084350.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g008720.2_Solyc12g009990.2,,Solyc12g008720.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g038600.2_Solyc12g009990.2,,Solyc12g038600.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g057250.2_Solyc12g009990.2,,Solyc01g057250.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g031760.1_Solyc12g009990.2,,Solyc09g031760.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g096150.2_Solyc12g009990.2,,Solyc12g096150.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g093970.3_Solyc12g009990.2,,Solyc03g093970.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g009210.3_Solyc12g009990.2,,Solyc06g009210.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g007250.3_Solyc12g009990.2,,Solyc09g007250.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g006580.3_Solyc12g009990.2,,Solyc10g006580.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g084615.1_Solyc12g009990.2,,Solyc10g084615.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g061970.2_Solyc12g009990.2,,Solyc10g061970.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g099830.3_Solyc12g009990.2,,Solyc01g099830.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g096360.3_Solyc12g009990.2,,Solyc03g096360.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g034380.1_Solyc12g009990.2,,Solyc06g034380.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g069860.3_Solyc12g009990.2,,Solyc06g069860.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g009540.1_Solyc12g009990.2,,Solyc04g009540.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g080150.2_Solyc12g009990.2,,Solyc04g080150.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g016390.2_Solyc12g009990.2,,Solyc04g016390.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g116810.3_Solyc12g009990.2,,Solyc03g116810.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g097950.3_Solyc12g009990.2,,Solyc03g097950.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g071880.3_Solyc12g009990.2,,Solyc06g071880.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g099820.1_Solyc12g009990.2,,Solyc12g099820.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g010240.3_Solyc12g009990.2,,Solyc04g010240.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g011980.1_Solyc12g009990.2,,Solyc02g011980.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g072465.1_Solyc12g009990.2,,Solyc06g072465.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g017680.3_Solyc12g009990.2,,Solyc04g017680.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g018610.1_Solyc12g009990.2,,Solyc10g018610.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g007390.3_Solyc12g009990.2,,Solyc10g007390.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g014720.3_Solyc12g009990.2,,Solyc04g014720.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g047580.1_Solyc12g009990.2,,Solyc01g047580.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc11g071490.2_Solyc12g009990.2,,Solyc11g071490.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g009985.1_Solyc12g009990.2,,Solyc06g009985.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g062840.1_Solyc12g009990.2,,Solyc02g062840.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g017750.3_Solyc12g009990.2,,Solyc04g017750.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g119380.2_Solyc12g009990.2,,Solyc03g119380.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g032880.3_Solyc12g009990.2,,Solyc05g032880.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g073310.3_Solyc12g009990.2,,Solyc06g073310.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g068530.3_Solyc12g009990.2,,Solyc01g068530.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g075620.3_Solyc12g009990.2,,Solyc06g075620.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g091740.3_Solyc12g009990.2,,Solyc09g091740.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g117320.3_Solyc12g009990.2,,Solyc03g117320.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g050015.1_Solyc12g009990.2,,Solyc05g050015.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g072660.3_Solyc12g009990.2,,Solyc04g072660.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g005720.3_Solyc12g009990.2,,Solyc09g005720.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g047590.2_Solyc12g009990.2,,Solyc01g047590.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc08g075700.3_Solyc12g009990.2,,Solyc08g075700.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g068400.3_Solyc12g009990.2,,Solyc06g068400.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g112360.1_Solyc12g009990.2,,Solyc03g112360.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g052810.3_Solyc12g009990.2,,Solyc05g052810.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g047597.1_Solyc12g009990.2,,Solyc01g047597.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc11g062270.2_Solyc12g009990.2,,Solyc11g062270.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g086330.2_Solyc12g009990.2,,Solyc10g086330.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g019285.1_Solyc12g009990.2,,Solyc10g019285.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g005740.2_Solyc12g009990.2,,Solyc09g005740.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g011985.1_Solyc12g009990.2,,Solyc02g011985.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g007560.3_Solyc12g009990.2,,Solyc05g007560.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g048930.1_Solyc12g009990.2,,Solyc04g048930.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g092280.1_Solyc12g009990.2,,Solyc02g092280.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g072900.3_Solyc12g009990.2,,Solyc06g072900.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc07g062190.3_Solyc12g009990.2,,Solyc07g062190.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g053385.1_Solyc12g009990.2,,Solyc06g053385.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc00g017540.2_Solyc12g009990.2,,Solyc00g017540.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g098330.2_Solyc12g009990.2,,Solyc12g098330.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g096700.2_Solyc12g009990.2,,Solyc12g096700.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g103510.3_Solyc12g009990.2,,Solyc01g103510.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g099900.3_Solyc12g009990.2,,Solyc01g099900.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g090410.3_Solyc12g009990.2,,Solyc09g090410.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc11g066410.2_Solyc12g009990.2,,Solyc11g066410.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g092430.1_Solyc12g009990.2,,Solyc02g092430.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g051660.3_Solyc12g009990.2,,Solyc04g051660.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g075430.3_Solyc12g009990.2,,Solyc09g075430.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g064670.1_Solyc12g009990.2,,Solyc02g064670.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g033575.1_Solyc12g009990.2,,Solyc10g033575.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g085900.2_Solyc12g009990.2,,Solyc10g085900.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g096220.2_Solyc12g009990.2,,Solyc12g096220.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g044000.1_Solyc12g009990.2,,Solyc03g044000.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g010930.2_Solyc12g009990.2,,Solyc12g010930.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g090610.3_Solyc12g009990.2,,Solyc09g090610.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g053680.2_Solyc12g009990.2,,Solyc05g053680.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g075290.3_Solyc12g009990.2,,Solyc09g075290.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc00g017550.2_Solyc12g009990.2,,Solyc00g017550.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g117060.3_Solyc12g009990.2,,Solyc03g117060.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g079790.1_Solyc12g009990.2,,Solyc10g079790.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g090420.2_Solyc12g009990.2,,Solyc02g090420.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g083740.2_Solyc12g009990.2,,Solyc10g083740.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g047090.2_Solyc12g009990.2,,Solyc10g047090.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g014395.1_Solyc12g009990.2,,Solyc12g014395.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g010960.2_Solyc12g009990.2,,Solyc01g010960.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g058990.2_Solyc12g009990.2,,Solyc03g058990.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g052800.3_Solyc12g009990.2,,Solyc05g052800.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc08g075090.3_Solyc12g009990.2,,Solyc08g075090.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g005690.1_Solyc12g009990.2,,Solyc05g005690.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g094560.3_Solyc12g009990.2,,Solyc01g094560.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g104470.3_Solyc12g009990.2,,Solyc01g104470.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g044440.2_Solyc12g009990.2,,Solyc03g044440.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc07g063910.3_Solyc12g009990.2,,Solyc07g063910.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc11g043150.2_Solyc12g009990.2,,Solyc11g043150.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc08g082740.3_Solyc12g009990.2,,Solyc08g082740.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g007560.3_Solyc12g009990.2,,Solyc09g007560.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g075150.3_Solyc12g009990.2,,Solyc09g075150.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g092080.2_Solyc12g009990.2,,Solyc02g092080.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g087930.3_Solyc12g009990.2,,Solyc02g087930.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g047593.1_Solyc12g009990.2,,Solyc01g047593.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g080590.2_Solyc12g009990.2,,Solyc10g080590.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g090600.3_Solyc12g009990.2,,Solyc09g090600.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g078960.2_Solyc12g009990.2,,Solyc10g078960.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g082750.3_Solyc12g009990.2,,Solyc06g082750.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g008800.3_Solyc12g009990.2,,Solyc09g008800.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g072130.3_Solyc12g009990.2,,Solyc02g072130.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g025520.3_Solyc12g009990.2,,Solyc03g025520.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g082760.3_Solyc12g009990.2,,Solyc06g082760.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g053440.3_Solyc12g009990.2,,Solyc05g053440.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g008340.3_Solyc12g009990.2,,Solyc01g008340.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g007670.3_Solyc12g009990.2,,Solyc06g007670.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g025200.2_Solyc12g009990.2,,Solyc09g025200.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g058210.2_Solyc12g009990.2,,Solyc03g058210.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g023730.1_Solyc12g009990.2,,Solyc05g023730.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g091580.3_Solyc12g009990.2,,Solyc01g091580.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g017290.1_Solyc12g009990.2,,Solyc12g017290.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g076870.3_Solyc12g009990.2,,Solyc06g076870.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g065970.1_Solyc12g009990.2,,Solyc01g065970.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g054070.3_Solyc12g009990.2,,Solyc05g054070.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g092090.3_Solyc12g009990.2,,Solyc09g092090.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g111230.3_Solyc12g009990.2,,Solyc03g111230.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g042740.2_Solyc12g009990.2,,Solyc12g042740.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g085480.2_Solyc12g009990.2,,Solyc10g085480.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g037877.1_Solyc12g009990.2,,Solyc10g037877.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g082870.3_Solyc12g009990.2,,Solyc06g082870.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g047150.2_Solyc12g009990.2,,Solyc10g047150.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc07g055830.3_Solyc12g009990.2,,Solyc07g055830.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc03g112450.3_Solyc12g009990.2,,Solyc03g112450.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g071720.1_Solyc12g009990.2,,Solyc06g071720.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g062810.3_Solyc12g009990.2,,Solyc02g062810.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g104590.3_Solyc12g009990.2,,Solyc01g104590.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g054810.3_Solyc12g009990.2,,Solyc05g054810.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g025710.1_Solyc12g009990.2,,Solyc05g025710.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc08g078010.3_Solyc12g009990.2,,Solyc08g078010.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g062830.2_Solyc12g009990.2,,Solyc02g062830.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc08g067950.3_Solyc12g009990.2,,Solyc08g067950.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g009940.3_Solyc12g009990.2,,Solyc09g009940.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g071870.3_Solyc12g009990.2,,Solyc06g071870.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g038060.2_Solyc12g009990.2,,Solyc10g038060.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc00g111170.2_Solyc12g009990.2,,Solyc00g111170.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g010350.2_Solyc12g009990.2,,Solyc12g010350.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g100160.2_Solyc12g009990.2,,Solyc12g100160.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g042740.2_Solyc12g009990.2,,Solyc12g042740.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g005330.2_Solyc12g009990.2,,Solyc12g005330.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g008010.3_Solyc12g009990.2,,Solyc05g008010.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc07g061900.3_Solyc12g009990.2,,Solyc07g061900.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g091520.2_Solyc12g009990.2,,Solyc09g091520.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g038590.2_Solyc12g009990.2,,Solyc12g038590.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc11g008520.2_Solyc12g009990.2,,Solyc11g008520.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g033560.2_Solyc12g009990.2,,Solyc10g033560.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc09g075160.3_Solyc12g009990.2,,Solyc09g075160.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g009370.3_Solyc12g009990.2,,Solyc05g009370.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc05g054580.3_Solyc12g009990.2,,Solyc05g054580.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc02g082090.3_Solyc12g009990.2,,Solyc02g082090.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g026100.1_Solyc12g009990.2,,Solyc04g026100.1,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g086010.2_Solyc12g009990.2,,Solyc10g086010.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g051200.3_Solyc12g009990.2,,Solyc06g051200.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc12g088730.2_Solyc12g009990.2,,Solyc12g088730.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc01g009100.3_Solyc12g009990.2,,Solyc01g009100.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc11g012110.2_Solyc12g009990.2,,Solyc11g012110.2,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc08g065760.3_Solyc12g009990.2,,Solyc08g065760.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc06g036050.3_Solyc12g009990.2,,Solyc06g036050.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc10g006580.3_Solyc12g009990.2,,Solyc10g006580.3,Solyc12g009990.2,,,,,,,STRING database,Interacting protein
+Solyc04g078650.3_Solyc04g056640.1,,Solyc04g078650.3,Solyc04g056640.1,,,,,,,STRING database,Interacting protein
+Solyc05g023760.3_Solyc04g056640.1,,Solyc05g023760.3,Solyc04g056640.1,,,,,,,STRING database,Interacting protein
+Solyc11g071810.2_Solyc04g056640.1,,Solyc11g071810.2,Solyc04g056640.1,,,,,,,STRING database,Interacting protein
+Solyc02g083950.3_Solyc04g056640.1,,Solyc02g083950.3,Solyc04g056640.1,,,,,,,STRING database,Interacting protein
+Solyc08g079100.3_Solyc04g056640.1,,Solyc08g079100.3,Solyc04g056640.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc03g043710.1,,Solyc02g031750.3,Solyc03g043710.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc03g043710.1,,Solyc02g069020.3,Solyc03g043710.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc04g071000.1,,Solyc02g069020.3,Solyc04g071000.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc04g071000.1,,Solyc02g031750.3,Solyc04g071000.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc05g053010.1,,Solyc02g069020.3,Solyc05g053010.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc05g053010.1,,Solyc02g031750.3,Solyc05g053010.1,,,,,,,STRING database,Interacting protein
+Solyc08g081320.3_Solyc06g069610.1,,Solyc08g081320.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc08g068220.3_Solyc06g069610.1,,Solyc08g068220.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc08g075310.3_Solyc06g069610.1,,Solyc08g075310.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc08g068210.3_Solyc06g069610.1,,Solyc08g068210.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc04g025870.3_Solyc06g069610.1,,Solyc04g025870.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc11g005220.2_Solyc06g069610.1,,Solyc11g005220.2,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc07g048100.2_Solyc06g069610.1,,Solyc07g048100.2,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc05g026130.3_Solyc06g069610.1,,Solyc05g026130.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc05g005780.3_Solyc06g069610.1,,Solyc05g005780.3,Solyc06g069610.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc09g005000.1,,Solyc02g031750.3,Solyc09g005000.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc09g005000.1,,Solyc02g069020.3,Solyc09g005000.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc10g080510.1,,Solyc02g069020.3,Solyc10g080510.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc10g080510.1,,Solyc02g031750.3,Solyc10g080510.1,,,,,,,STRING database,Interacting protein
+Solyc02g031750.3_Solyc10g084860.1,,Solyc02g031750.3,Solyc10g084860.1,,,,,,,STRING database,Interacting protein
+Solyc02g069020.3_Solyc10g084860.1,,Solyc02g069020.3,Solyc10g084860.1,,,,,,,STRING database,Interacting protein
+Solyc10g007270.3_Solyc07g017230.3,,Solyc10g007270.3,Solyc07g017230.3,,,,,,,STRING database,Interacting protein
+Solyc03g120955.1_Solyc07g017230.3,,Solyc03g120955.1,Solyc07g017230.3,,,,,,,STRING database,Interacting protein
+Solyc03g120955.1_Solyc05g047570.2,,Solyc03g120955.1,Solyc05g047570.2,,,,,,,STRING database,Interacting protein
+Solyc10g007270.3_Solyc05g047570.2,,Solyc10g007270.3,Solyc05g047570.2,,,,,,,STRING database,Interacting protein
+Solyc08g048070.1_Solyc03g005700.1,,Solyc08g048070.1,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc06g072600.3_Solyc03g005700.1,,Solyc06g072600.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc03g121860.1_Solyc03g005700.1,,Solyc03g121860.1,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc07g009320.3_Solyc03g005700.1,,Solyc07g009320.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc08g081430.3_Solyc03g005700.1,,Solyc08g081430.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc06g082800.3_Solyc03g005700.1,,Solyc06g082800.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc01g098230.3_Solyc03g005700.1,,Solyc01g098230.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc10g024350.2_Solyc03g005700.1,,Solyc10g024350.2,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc06g007710.3_Solyc03g005700.1,,Solyc06g007710.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc04g079270.3_Solyc03g005700.1,,Solyc04g079270.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc10g086510.2_Solyc03g005700.1,,Solyc10g086510.2,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc12g049220.2_Solyc03g005700.1,,Solyc12g049220.2,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc03g097640.3_Solyc03g005700.1,,Solyc03g097640.3,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc11g071890.2_Solyc03g005700.1,,Solyc11g071890.2,Solyc03g005700.1,,,,,,,STRING database,Interacting protein
+Solyc07g009320.3_Solyc06g008120.1,,Solyc07g009320.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc03g121860.1_Solyc06g008120.1,,Solyc03g121860.1,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc08g081430.3_Solyc06g008120.1,,Solyc08g081430.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc08g048070.1_Solyc06g008120.1,,Solyc08g048070.1,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc06g072600.3_Solyc06g008120.1,,Solyc06g072600.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc10g024350.2_Solyc06g008120.1,,Solyc10g024350.2,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc06g082800.3_Solyc06g008120.1,,Solyc06g082800.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc01g098230.3_Solyc06g008120.1,,Solyc01g098230.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc04g079270.3_Solyc06g008120.1,,Solyc04g079270.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc10g086510.2_Solyc06g008120.1,,Solyc10g086510.2,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc06g007710.3_Solyc06g008120.1,,Solyc06g007710.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc11g071890.2_Solyc06g008120.1,,Solyc11g071890.2,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc12g049220.2_Solyc06g008120.1,,Solyc12g049220.2,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc03g097640.3_Solyc06g008120.1,,Solyc03g097640.3,Solyc06g008120.1,,,,,,,STRING database,Interacting protein
+Solyc02g076710.3_Solyc07g017737.1,,Solyc02g076710.3,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc03g044280.2_Solyc07g017737.1,,Solyc03g044280.2,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc04g080880.3_Solyc07g017737.1,,Solyc04g080880.3,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc03g044230.1_Solyc07g017737.1,,Solyc03g044230.1,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc03g044240.2_Solyc07g017737.1,,Solyc03g044240.2,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc12g088670.2_Solyc07g017737.1,,Solyc12g088670.2,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc02g093040.3_Solyc07g017737.1,,Solyc02g093040.3,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc02g076730.2_Solyc07g017737.1,,Solyc02g076730.2,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc04g078540.3_Solyc07g017737.1,,Solyc04g078540.3,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc03g111330.3_Solyc07g017737.1,,Solyc03g111330.3,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc12g088670.2_Solyc07g017737.1,,Solyc12g088670.2,Solyc07g017737.1,,,,,,,STRING database,Interacting protein
+Solyc02g076690.3_Solyc07g017737.1,,Solyc02g076690.3,Solyc07g017737.1,,,,,,,STRING database,Interacting protein

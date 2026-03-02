@@ -1,0 +1,10 @@
+name: shiny
+title:
+username: plantcellchat
+account: plantcellchat
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14320265
+bundleId: 9993233
+url: https://plantcellchat.shinyapps.io/shiny/
+version: 1
