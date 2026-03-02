@@ -26,25 +26,27 @@ If you don't already have R installed, follow the instructions [here](https://cr
 ```r
 install.packages(c("shiny", "ggplot2", "dplyr", "plotly", "Cairo"))
 devtools::install_github("plantcellchat/PlantCellChat")
+```
 ###  Step 2: Clone the repository
 
 Clone the repository to your local machine using git:
-
-git clone https://github.com/your-username/plantcellchat-shiny.git
-cd plantcellchat-shiny
-Step 3: Run the Shiny App
+```bash
+git clone https://github.com/mrliuw/PlantCellChatDB.git
+cd PlantCellChatDB
+```bash
+###   Step 3: Run the Shiny App
 
 After cloning the repository, navigate to the project directory and run the app:
-
+```r
 Rscript -e "shiny::runApp()"
-
+```
 Alternatively, open the app.R file in RStudio and click the "Run App" button to launch the app.
 
-Step 4: (Optional) Host the app on a server
+###   Step 4: (Optional) Host the app on a server
 
 If you want to host the app on a server using Shiny Server or Docker, follow the relevant instructions in the respective documentation for those tools.
 
-Usage
+###   Usage
 
 Once the app is running, you will be able to:
 
@@ -56,7 +58,7 @@ Plot: View interactive plots of cell communication networks, ligand-receptor int
 
 Export: Optionally export figures and data for further analysis.
 
-Key Input Parameters
+###   Key Input Parameters
 
 Ligand type: Choose between "lrpairs" or "signal" to specify the type of data you want to analyze.
 
@@ -66,13 +68,13 @@ Top genes: Choose the number of top genes to visualize in the plots (e.g., 10, 2
 
 Source/Target cells: Specify the source and target cell types for ligand-receptor interactions.
 
-Troubleshooting
+###   Troubleshooting
 
 Unable to generate plots: Ensure you have the necessary libraries installed. If running on a server, ensure X11 or virtual graphics are set up properly.
 
 Missing data: The app requires pre-processed data from PlantCellChatDB. Make sure you have the correct dataset loaded.
 
 Plotting errors: Check that your R version is compatible with the installed packages and that all dependencies are correctly installed.
-License
+###   License
 
-This project is licensed under the MIT License - see the LICENSE  file for details.
+This project is licensed under the MIT License.
