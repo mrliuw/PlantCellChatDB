@@ -33,7 +33,7 @@ Clone the repository to your local machine using git:
 ```bash
 git clone https://github.com/mrliuw/PlantCellChatDB.git
 cd PlantCellChatDB
-```bash
+```
 ###   Step 3: Run the Shiny App
 
 After cloning the repository, navigate to the project directory and run the app:
